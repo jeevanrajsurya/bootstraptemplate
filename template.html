@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zay E-commerce</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+
+  <style>
+    /* Custom Styles for layout */
+    .main {
+      background-color:#efefef;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap; 
+      padding: 40px;
+    }
+
+    .main .content {
+      flex: 1 1 100px;
+      padding: 20px;
+    }
+
+    .main .image img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    /* backgrounds */
+    .sec2-bg{
+      padding: 50px 20px;
+      background-color: #ffffff;
+    }
+    .sec3-bg {
+      padding: 50px 20px;
+      background-color: #e9eef5 ;
+    }
+
+    /* For small devices */
+    @media (max-width: 768px) {
+      .main {
+        background-color:#efefef;
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .main .image {
+        margin-top: 20px;
+      }
+
+      .card {
+        height: auto;
+      }
+  }
+
+      /*  Carousel Style */
+
+.carousel-img {
+    max-width: 80%;
+    height: auto;
+    }
+
+#hero-carousel {
+  background-color:#efefef; 
+}
+
+.carousel-item {
+  background-color:#efefef; 
+  
+}
+
+
+/*  Tablet view */
+@media (max-width: 992px) {
+  .carousel-item {
+    min-height: 60vh;
+    text-align: center;
+  }
+  .carousel h1 {
+    font-size: 2rem;
+  }
+  .carousel h5 {
+    font-size: 1.2rem;
+  }
+}
+
+/*  Mobile view */
+@media (max-width: 576px) {
+  .carousel-item {
+    flex-direction: column;
+    text-align: center;
+  }
+  .carousel-img {
+    width: 85%;
+    margin-top: 20px;
+  }
+}
+  </style>
+</head>
+<body>
+   <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-xl">
+      <a class="navbar-brand" href="#">
+        <img src="./../images/bstemplatelogo.png" alt="Bootstrap" width="200" height="50">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item mx-1"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item mx-1"><a class="nav-link" href="#">Themes</a></li>
+          <li class="nav-item dropdown mx-1">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Themesfeatures</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Nxtpro wordpress themes</a></li>
+              <li><a class="dropdown-item" href="#">All demo design</a></li>
+            </ul>
+          </li>
+          <li class="nav-item mx-1"><a class="nav-link" href="#">Pricing</a></li>
+          <li class="nav-item mx-1"><a class="nav-link" href="#">Support</a></li>
+        </ul>
+        <div class="btn btn-primary rounded-pill m-1">My Account</div>
+      </div>
+    </div>
+  </nav>
+
+
+<!-- Carousel Section -->
+<div id="hero-carousel" class="carousel slide" data-bs-ride="false" data-bs-interval="false">
+  <div class="carousel-inner">
+
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <div class="container d-flex align-items-center justify-content-between flex-wrap py-5">
+        <div class="col-lg-6 col-md-6 col-12 text-start">
+          <h1 class="display-5 fw-normal fs-1"><span class="text-success">zay</span> e-commerce</h1>
+          <h4 class="display-6 fw-light fs-2">Tiny and Perfect eCommerce Template</h4>
+          <p class="display-6 fs-5">
+            Zay Shop is an eCommerce HTML5 CSS template with latest version of Bootstrap 5(beta 1).
+            Image credits go to <span class="text-success text-decoration-underline">Freepik Stories, Unsplash and Icons 8.</span>
+          </p>
+        </div>
+        <div class="col-lg-6 col-md-6 col-12 text-center">
+          <img src="./../images/shoeimg.jpg" class="img-fluid carousel-img" alt="Shoe">
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <div class="container d-flex align-items-center justify-content-between flex-wrap py-5">
+        <div class="col-lg-6 col-md-6 col-12 text-start">
+          <h1 class="display-5 fw-normal fs-1">Proident occaecat</h1>
+          <h4 class="display-6 fw-light fs-2">Aliquip ex ea commodo consequat</h4>
+          <p class="display-6 fs-5">
+            You are permitted to use this Zay CSS template for your commercial websites. 
+            You are not permitted to re-distribute the template ZIP file in any kind of template collection websites.
+          </p>
+        </div>
+        <div class="col-lg-6 col-md-6 col-12 text-center">
+          <img src="./../images/cylinderimg.jpg" class="img-fluid carousel-img" alt="cylinder">
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="carousel-item">
+      <div class="container d-flex align-items-center justify-content-between flex-wrap py-5">
+        <div class="col-lg-6 col-md-6 col-12 text-start">
+          <h1 class="display-5 fw-normal fs-1">Repr in voluptate</h1>
+          <h4 class="display-6 fw-light fs-2">Ullamco laboris nisi ut</h4>
+          <p class="display-6 fs-5">
+            We bring you 100% free CSS templates for your websites. 
+            If you wish to support TemplateMo, please make a small contribution via PayPal or tell your friends about our website. Thank you.
+          </p>
+        </div>
+        <div class="col-lg-6 col-md-6 col-12 text-center">
+          <img src="./../images/lamppostimg.jpg" class="img-fluid carousel-img" alt="lamp">
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#hero-carousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon bg-success rounded-circle p-3" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#hero-carousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon bg-success rounded-circle p-3" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+
+<!-- Section 2 -->
+  <div class="sec2-bg">
+    <h4 class="display-5 fw-light text-center">Categories of The Month</h4>
+    <p class="display-6 fs-5 text-center">
+      Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+    </p>
+
+    <div class="container text-center">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card h-100">
+            <img src="./../images/watchimg.jpg" class="card-img-top rounded-pill">
+            <div class="card-body">
+              <h5 class="card-title">Watches</h5>
+              <p class="card-text">Fastrack targets first-time buyers with color-forward designs and approachable pricing.</p>
+              <a href="#" class="btn btn-success">Go shop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card h-100">
+            <img src="./../images/blackshoe.jpg" class="card-img-top rounded-pill">
+            <div class="card-body">
+              <h5 class="card-title">Shoes</h5>
+              <p class="card-text">Shoes can also be a fashion statement, reflecting our personal style and personality.</p>
+              <a href="#" class="btn btn-success">Go shop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card h-100">
+            <img src="./../images/coolerimg.jpg" class="card-img-top rounded-pill">
+            <div class="card-body">
+              <h5 class="card-title">Accessories</h5>
+              <p class="card-text">Fashion accessories are wearable or carryable items that complete or highlight a garment.</p>
+              <a href="#" class="btn btn-success">Go shop</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Section 3 -->
+  <div class="sec3-bg">
+    <h4 class="display-5 fw-light text-center">Categories of The Month</h4>
+    <p class="display-6 fs-5 text-center">
+      Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+    </p>
+
+    <div class="container text-center">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card h-100 border">
+            <img src="./../images/torachimg.jpg" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Gym Weight</h5>
+              <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt in culpa qui officia deserunt.</p>
+              <p class="card-text"><small class="text-body-secondary">(Review 37)</small></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card h-100 border">
+            <img src="./../images/smartwatchimg.jpg" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Cloud Nike Shoes</h5>
+              <p class="card-text">Aenean gravida dignissim finibus. Nullam ipsum diam, posuere vitae pharetra sed, commodo ullamcorper.</p>
+              <p class="card-text"><small class="text-body-secondary">(Review 43)</small></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card h-100 border">
+            <img src="./../images/oldwatchimg.jpg" class="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Summer Addides Shoes</h5>
+              <p class="card-text">Curabitur ac mi sit amet diam luctus porta. Phasellus pulvinar sagittis diam, et scelerisque ipsum lobortis nec.</p>
+              <p class="card-text"><small class="text-body-secondary">(Review 63)</small></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

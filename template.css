@@ -1,0 +1,240 @@
+/*
+<!--  Navbar Section -->
+  <nav class="navbar bg-body-tertiary navbar-expand-lg">
+    <div class="container-xl">
+      <a class="navbar-brand" href="#">
+        <img src="./../images/bstemplatelogo.png" alt="Bootstrap" width="200px" height="50px">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item mx-1"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item mx-1"><a class="nav-link" href="#">Themes</a></li>
+          <li class="nav-item dropdown mx-1">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Themesfeatures</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Nxtpro wordpress themes</a></li>
+              <li><a class="dropdown-item" href="#">All demo design</a></li>
+            </ul>
+          </li>
+          <li class="nav-item mx-1"><a class="nav-link" href="#">Pricing</a></li>
+          <li class="nav-item mx-1"><a class="nav-link" href="#">Support</a></li>
+        </ul>
+        <div class="btn btn-primary rounded-pill m-1">My Account</div>
+      </div>
+    </div>
+  </nav>
+
+  <!--  Carousel Section (Main Section) -->
+  <div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active" data-bs-interval="10000">
+        <img src="./../images/shoeimg.jpg" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h1 class="display-5 fw-normal fs-1"><span class="text-success">zay</span> e-commerce</h1>
+          <h4 class="display-6 fw-light fs-2">Tiny and Perfect eCommerce Template</h4>
+          <p class="display-6 fs-5">
+            Zay Shop is an eCommerce HTML5 CSS template with latest version of Bootstrap 5(beta 1).
+            Image credits go to <span class="text-success text-decoration-underline">Freepik Stories, Unsplash and Icons 8.</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="carousel-item" data-bs-interval="2000">
+        <img src="./../images/cylinderimg.jpg" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h1 class="display-5 fw-normal fs-1">Proident occaecat</h1>
+          <h4 class="display-6 fw-light fs-2">Aliquip ex ea commodo consequat</h4>
+          <p class="display-6 fs-5">
+            You are permitted to use this Zay CSS template for your commercial websites.
+          </p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="./../images/lamppostimg.jpg" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h1 class="display-5 fw-normal fs-1">Repr in voluptate</h1>
+          <h4 class="display-6 fw-light fs-2">Ullamco laboris nisi ut</h4>
+          <p class="display-6 fs-5">
+            We bring you 100% free CSS templates for your websites.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!--  Section 2 (Cards) -->
+  <div class="sec2-bg">
+    <h4 class="display-5 fw-light text-center">Categories of The Month</h4>
+    <p class="display-6 fs-5 text-center">
+      Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+    </p>
+
+    <div class="container text-center">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card h-100">
+            <img src="./../images/watchimg.jpg" class="card-img-top rounded-pill" alt="">
+            <div class="card-body">
+              <h5 class="card-title">Watches</h5>
+              <p class="card-text">Fastrack targets first-time buyers with color-forward designs.</p>
+              <a href="#" class="btn btn-success">Go shop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card h-100">
+            <img src="./../images/blackshoe.jpg" class="card-img-top rounded-pill" alt="">
+            <div class="card-body">
+              <h5 class="card-title">Shoes</h5>
+              <p class="card-text">Shoes can also be a fashion statement, reflecting our style.</p>
+              <a href="#" class="btn btn-success">Go shop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card h-100">
+            <img src="./../images/coolerimg.jpg" class="card-img-top rounded-pill" alt="">
+            <div class="card-body">
+              <h5 class="card-title">Accessories</h5>
+              <p class="card-text">Fashion accessories complete or highlight a garment.</p>
+              <a href="#" class="btn btn-success">Go shop</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-xl">
+      <a class="navbar-brand" href="#">
+        <img src="./../images/bstemplatelogo.png" alt="Bootstrap" width="200" height="50">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item mx-1"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item mx-1"><a class="nav-link" href="#">Themes</a></li>
+          <li class="nav-item dropdown mx-1">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Themesfeatures</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Nxtpro wordpress themes</a></li>
+              <li><a class="dropdown-item" href="#">All demo design</a></li>
+            </ul>
+          </li>
+          <li class="nav-item mx-1"><a class="nav-link" href="#">Pricing</a></li>
+          <li class="nav-item mx-1"><a class="nav-link" href="#">Support</a></li>
+        </ul>
+        <div class="btn btn-primary rounded-pill m-1">My Account</div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Section -->
+  <div class="main">
+    <div class="content">
+      <h1 class="display-5 fw-normal fs-1"><span class="text-success">zay</span> e-commerce</h1>
+      <h4 class="display-6 fw-light fs-2">Tiny and Perfect eCommerce Template</h4>
+      <p class="display-6 fs-5">
+        Zay Shop is an eCommerce HTML5 CSS template with latest version of Bootstrap 5(beta 1).
+        This template is 100% free provided by TemplateMo website. Image credits go to
+        <span class="text-success text-decoration-underline"> Freepik Stories, Unsplash and Icons 8.</span>
+      </p>
+    </div>
+    <div class="image">
+      <img src="./../images/cylinderimg.jpg" alt="logo">
+    </div>
+  </div>
+
+  <!-- Section 2 -->
+  <div class="sec2-bg">
+    <h4 class="display-5 fw-light text-center">Categories of The Month</h4>
+    <p class="display-6 fs-5 text-center">
+      Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+    </p>
+
+    <div class="container text-center">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card h-100">
+            <img src="./../images/watchimg.jpg" class="card-img-top rounded-pill">
+            <div class="card-body">
+              <h5 class="card-title">Watches</h5>
+              <p class="card-text">Fastrack targets first-time buyers with color-forward designs and approachable pricing.</p>
+              <a href="#" class="btn btn-success">Go shop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card h-100">
+            <img src="./../images/blackshoe.jpg" class="card-img-top rounded-pill">
+            <div class="card-body">
+              <h5 class="card-title">Shoes</h5>
+              <p class="card-text">Shoes can also be a fashion statement, reflecting our personal style and personality.</p>
+              <a href="#" class="btn btn-success">Go shop</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+          <div class="card h-100">
+            <img src="./../images/coolerimg.jpg" class="card-img-top rounded-pill">
+            <div class="card-body">
+              <h5 class="card-title">Accessories</h5>
+              <p class="card-text">Fashion accessories are wearable or carryable items that complete or highlight a garment.</p>
+              <a href="#" class="btn btn-success">Go shop</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
